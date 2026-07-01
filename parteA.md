@@ -1,0 +1,1 @@
+- es un proyecto antiguo por lo que dijo bastantes cosas con sentido
